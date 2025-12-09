@@ -2,7 +2,6 @@
 tags:
   - 프린터
   - DNP
-  - Hot Folder
 aliases:
   - DNP 설정
   - 포토프린터
